@@ -1,0 +1,12 @@
+# Build outputs
+bin/
+obj/
+*.ispac
+BuildLog.xml
+
+# User-specific files
+*.user
+.vs/
+
+# Sensitive config
+*.dtsConfig
